@@ -17,6 +17,20 @@ As estações aparecem na ordem da linha. Estação sem validação no mês não
 Documentação das principais alterações deste repositório.
 Baseado na filosofia [Mantenha um Changelog](https://keepachangelog.com/pt-BR/1.0.0/).
 
-### [1.0.0] - 20XX-XX-XX
+### [1.1.0] - 2026-12-23
+
+- Incluído o recurso `demanda-mensal-metro-bh_2026-01` (Janeiro 2026): 19 estações, 1.657.489 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-02` (Fevereiro 2026): 20 estações, 1.927.105 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-03` (Março 2026): 20 estações, 2.082.408 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-04` (Abril 2026): 20 estações, 1.988.945 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-05` (Maio 2026): 20 estações, 2.079.974 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-06` (Junho 2026): 22 estações, 1.999.084 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-07` (Julho 2026): 22 estações, 2.073.807 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-08` (Agosto 2026): 22 estações, 2.132.249 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-09` (Setembro 2026): 22 estações, 2.063.471 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-10` (Outubro 2026): 22 estações, 2.096.492 passageiros.
+- Incluído o recurso `demanda-mensal-metro-bh_2026-11` (Novembro 2026): 22 estações, 1.966.234 passageiros.
+
+### [1.0.0] - 2026-12-23
 
 - Versão inicial
