@@ -1,0 +1,771 @@
+{
+  "version": "4.16.6",
+  "time": 0.134,
+  "errors": [],
+  "tasks": [
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, janeiro de 2026: 19 estações e 1.657.489 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-01",
+        "path": "data/demanda-mensal-metro-bh_2026-01.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Janeiro 2026",
+        "stats": {
+          "hash": "db3b72fa9317745798f0804ad43ac3aa",
+          "bytes": 703,
+          "fields": 4,
+          "rows": 19
+        }
+      },
+      "time": 0.017,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, fevereiro de 2026: 20 estações e 1.927.105 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-02",
+        "path": "data/demanda-mensal-metro-bh_2026-02.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Fevereiro 2026",
+        "stats": {
+          "hash": "4286ad1c4a8c5a2512181ba9b743557b",
+          "bytes": 739,
+          "fields": 4,
+          "rows": 20
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, março de 2026: 20 estações e 2.082.408 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-03",
+        "path": "data/demanda-mensal-metro-bh_2026-03.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Março 2026",
+        "stats": {
+          "hash": "687a1057707c9e84c1d79eb58471ab7a",
+          "bytes": 739,
+          "fields": 4,
+          "rows": 20
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, abril de 2026: 20 estações e 1.988.945 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-04",
+        "path": "data/demanda-mensal-metro-bh_2026-04.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Abril 2026",
+        "stats": {
+          "hash": "d6fe10335900282f4f887a140c570cb6",
+          "bytes": 739,
+          "fields": 4,
+          "rows": 20
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, maio de 2026: 20 estações e 2.079.974 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-05",
+        "path": "data/demanda-mensal-metro-bh_2026-05.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Maio 2026",
+        "stats": {
+          "hash": "4b7fd68a8fcbe7fe5e360b277ccb42c6",
+          "bytes": 739,
+          "fields": 4,
+          "rows": 20
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, junho de 2026: 22 estações e 1.999.084 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-06",
+        "path": "data/demanda-mensal-metro-bh_2026-06.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Junho 2026",
+        "stats": {
+          "hash": "d63dbd8b82818bb038ea2774ebd385ba",
+          "bytes": 798,
+          "fields": 4,
+          "rows": 22
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, julho de 2026: 22 estações e 2.073.807 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-07",
+        "path": "data/demanda-mensal-metro-bh_2026-07.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Julho 2026",
+        "stats": {
+          "hash": "152dde27a7c9330e516f6ce959a0db40",
+          "bytes": 801,
+          "fields": 4,
+          "rows": 22
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, agosto de 2026: 22 estações e 2.132.249 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-08",
+        "path": "data/demanda-mensal-metro-bh_2026-08.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Agosto 2026",
+        "stats": {
+          "hash": "405b8872eb831b708c985bbd3fd6dd84",
+          "bytes": 802,
+          "fields": 4,
+          "rows": 22
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, setembro de 2026: 22 estações e 2.063.471 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-09",
+        "path": "data/demanda-mensal-metro-bh_2026-09.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Setembro 2026",
+        "stats": {
+          "hash": "abe429e15af19b4bf922ddce8f0d6b50",
+          "bytes": 802,
+          "fields": 4,
+          "rows": 22
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, outubro de 2026: 22 estações e 2.096.492 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-10",
+        "path": "data/demanda-mensal-metro-bh_2026-10.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Outubro 2026",
+        "stats": {
+          "hash": "2f01cf3f17c05d8a2754afcd9f1ddfc2",
+          "bytes": 803,
+          "fields": 4,
+          "rows": 22
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por estação do Metrô de Belo Horizonte, novembro de 2026: 22 estações e 1.966.234 passageiros no mês. Passageiros são as validações nos bloqueios de entrada, de todas as formas de pagamento (inclusive gratuidades e integrações). Fonte: bilhetagem eletrônica do metrô.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-metro-bh_2026-11",
+        "path": "data/demanda-mensal-metro-bh_2026-11.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "linha",
+              "type": "string"
+            },
+            {
+              "name": "estacao",
+              "type": "string"
+            },
+            {
+              "name": "passageiros",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Novembro 2026",
+        "stats": {
+          "hash": "0e4ffec61cf87f88a4cbceea72948e7c",
+          "bytes": 803,
+          "fields": 4,
+          "rows": 22
+        }
+      },
+      "time": 0.007,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    }
+  ],
+  "stats": {
+    "errors": 0,
+    "tasks": 11
+  },
+  "valid": true
+}
